@@ -386,21 +386,26 @@ export function App() {
 
         {/* Nossa Turma & Tatame Gallery */}
         <section id="turma" className="mx-auto max-w-6xl px-5 py-20 border-b border-[#242920]">
-          <div className="mb-10 max-w-2xl space-y-3">
-            <h2 className="text-3xl font-extrabold tracking-[-0.02em] text-white sm:text-4xl">
-              Nossa turma e espaço de treino
-            </h2>
-            <p className="text-[#A1A1AA] text-base leading-relaxed">
-              Fotos reais do Studio Diego Nogueira e dos treinos da equipe.
-            </p>
-          </div>
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
+            <div className="lg:col-span-7 overflow-hidden rounded-2xl border border-[#242920] bg-[#121411] aspect-[16/10]">
+              <img
+                src="/images/turma-6.jpg"
+                alt="Espaço e recepção do Studio Diego Nogueira"
+                className="h-full w-full object-cover"
+              />
+            </div>
 
-          <div className="max-w-3xl overflow-hidden rounded-2xl border border-[#242920] bg-[#121411] aspect-[16/10]">
-            <img
-              src="/images/turma-6.jpg"
-              alt="Espaço e recepção do Studio Diego Nogueira"
-              className="h-full w-full object-cover"
-            />
+            <div className="lg:col-span-5 space-y-5">
+              <h2 className="text-3xl font-extrabold tracking-[-0.02em] text-white sm:text-4xl">
+                Nosso espaço de treino
+              </h2>
+              <p className="text-base text-[#D4D4D8] leading-relaxed">
+                O <strong className="text-white">Studio Diego Nogueira</strong> oferece um ambiente organizado, acolhedor e preparado para receber crianças, jovens e adultos com conforto e segurança.
+              </p>
+              <p className="text-sm text-[#A1A1AA] leading-relaxed">
+                Localizado no Jardim Aquarius, em São José dos Campos, com fácil acesso e estrutura completa para os treinos de Kickboxing e atendimentos individuais.
+              </p>
+            </div>
           </div>
         </section>
 
