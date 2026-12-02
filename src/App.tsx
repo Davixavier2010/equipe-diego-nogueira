@@ -395,21 +395,12 @@ export function App() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-            <div className="overflow-hidden rounded-2xl border border-[#242920] bg-[#121411] aspect-[16/10]">
-              <img
-                src="/images/turma-4.jpg"
-                alt="Turma de Kickboxing reunida na Equipe Diego Nogueira"
-                className="h-full w-full object-cover"
-              />
-            </div>
-            <div className="overflow-hidden rounded-2xl border border-[#242920] bg-[#121411] aspect-[16/10]">
-              <img
-                src="/images/turma-6.jpg"
-                alt="Treino local no Studio Diego Nogueira"
-                className="h-full w-full object-cover"
-              />
-            </div>
+          <div className="max-w-3xl overflow-hidden rounded-2xl border border-[#242920] bg-[#121411] aspect-[16/10]">
+            <img
+              src="/images/turma-6.jpg"
+              alt="Espaço e recepção do Studio Diego Nogueira"
+              className="h-full w-full object-cover"
+            />
           </div>
         </section>
 
