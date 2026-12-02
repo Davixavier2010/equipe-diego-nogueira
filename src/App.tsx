@@ -389,8 +389,8 @@ export function App() {
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-7 overflow-hidden rounded-2xl border border-[#242920] bg-[#121411] aspect-[16/10]">
               <img
-                src="/images/turma-6.jpg"
-                alt="Espaço e recepção do Studio Diego Nogueira"
+                src="/images/turma-3.jpg"
+                alt="Espaço de treino do Studio Diego Nogueira"
                 className="h-full w-full object-cover"
               />
             </div>
