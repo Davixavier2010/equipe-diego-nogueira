@@ -278,54 +278,29 @@ export function App() {
           </div>
         </section>
 
-        {/* Professor Diego Nogueira Section */}
-        <section id="professor" className="border-b border-[#242920] bg-[#121411]/40">
+        {/* Valores & União Section (Logo após a primeira dobra) */}
+        <section id="valores" className="border-b border-[#242920] bg-[#121411]/40">
           <div className="mx-auto grid max-w-6xl grid-cols-1 gap-10 px-5 py-20 lg:grid-cols-12 lg:items-center">
-            <div className="lg:col-span-5">
-              <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-[#242920] bg-[#121411]">
+            <div className="lg:col-span-6">
+              <div className="overflow-hidden rounded-2xl border border-[#242920] bg-[#121411] aspect-[16/10]">
                 <img
-                  src="/images/diego-nogueira.jpg"
-                  alt="Professor Diego Nogueira - Faixa Preta 4º Dan"
-                  className="h-full w-full object-cover object-center"
+                  src="/images/turma-4.jpg"
+                  alt="Turma da Equipe Diego Nogueira reunida no tatame"
+                  className="h-full w-full object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#090A09] via-transparent to-transparent" />
-                <div className="absolute bottom-5 left-5 right-5 rounded-xl border border-[#EAB308]/30 bg-[#090A09]/90 px-4 py-3 backdrop-blur-md">
-                  <p className="text-base font-extrabold text-white">Diego Nogueira</p>
-                  <p className="text-xs font-semibold text-[#EAB308]">
-                    Faixa Preta 4º Dan • Kickboxing
-                  </p>
-                </div>
               </div>
             </div>
 
-            <div className="lg:col-span-7 space-y-6">
+            <div className="lg:col-span-6 space-y-5">
               <h2 className="text-3xl font-extrabold tracking-[-0.02em] text-white sm:text-4xl">
-                Liderança dentro e fora do tatame
+                Muito além da técnica no tatame
               </h2>
               <p className="text-lg text-[#D4D4D8] leading-relaxed">
-                Com <strong className="text-white">10 anos de experiência</strong> formando atletas e praticantes, o Professor <strong className="text-white">Diego Nogueira (Faixa Preta 4º Dan)</strong> conduz uma metodologia que une técnica apurada de <strong className="text-white">Kickboxing</strong> com respeito, disciplina e evolução constante.
+                Na <strong className="text-white">Equipe Diego Nogueira</strong>, o Kickboxing vai muito além dos golpes. Ensinamos disciplina, respeito e o valor de <strong className="text-white">ajudar uns aos outros</strong> dentro e fora do tatame.
               </p>
               <p className="text-base text-[#A1A1AA] leading-relaxed">
-                Hoje a equipe conta com <strong className="text-white">mais de 60 alunos</strong> treinando regularmente em turmas divididas por idade e ritmo, garantindo atenção individualizada para crianças, jovens e adultos.
+                Cada treino fortalece o corpo e o caráter: quem já domina a técnica apoia quem está começando, criando um ambiente acolhedor onde todos evoluem juntos.
               </p>
-
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-3 pt-2">
-                <div className="rounded-xl border border-[#242920] bg-[#090A09] p-4">
-                  <Award className="h-5 w-5 text-[#EAB308] mb-2" />
-                  <p className="text-xl font-black text-white">4º Dan</p>
-                  <p className="text-xs text-[#A1A1AA]">Faixa Preta</p>
-                </div>
-                <div className="rounded-xl border border-[#242920] bg-[#090A09] p-4">
-                  <Calendar className="h-5 w-5 text-[#65A30D] mb-2" />
-                  <p className="text-xl font-black text-white">10 anos</p>
-                  <p className="text-xs text-[#A1A1AA]">Dando aula</p>
-                </div>
-                <div className="rounded-xl border border-[#242920] bg-[#090A09] p-4">
-                  <Users className="h-5 w-5 text-[#EAB308] mb-2" />
-                  <p className="text-xl font-black text-white">+60 alunos</p>
-                  <p className="text-xs text-[#A1A1AA]">Em atividade</p>
-                </div>
-              </div>
             </div>
           </div>
         </section>
@@ -420,39 +395,18 @@ export function App() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            <div className="sm:col-span-2 lg:col-span-2 overflow-hidden rounded-2xl border border-[#242920] bg-[#121411] aspect-[16/10]">
-              <img
-                src="/images/turma-1.jpg"
-                alt="Treino da Equipe Diego Nogueira no tatame"
-                className="h-full w-full object-cover"
-              />
-            </div>
-            <div className="overflow-hidden rounded-2xl border border-[#242920] bg-[#121411] aspect-[4/5] sm:aspect-auto">
-              <img
-                src="/images/turma-3.jpg"
-                alt="Alunos da Equipe Diego Nogueira"
-                className="h-full w-full object-cover"
-              />
-            </div>
-            <div className="overflow-hidden rounded-2xl border border-[#242920] bg-[#121411] aspect-[4/3]">
-              <img
-                src="/images/turma-2.jpg"
-                alt="Estrutura do Studio Diego Nogueira"
-                className="h-full w-full object-cover"
-              />
-            </div>
-            <div className="overflow-hidden rounded-2xl border border-[#242920] bg-[#121411] aspect-[4/3]">
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+            <div className="overflow-hidden rounded-2xl border border-[#242920] bg-[#121411] aspect-[16/10]">
               <img
                 src="/images/turma-4.jpg"
-                alt="Turma de Kickboxing reunida"
+                alt="Turma de Kickboxing reunida na Equipe Diego Nogueira"
                 className="h-full w-full object-cover"
               />
             </div>
-            <div className="overflow-hidden rounded-2xl border border-[#242920] bg-[#121411] aspect-[4/3]">
+            <div className="overflow-hidden rounded-2xl border border-[#242920] bg-[#121411] aspect-[16/10]">
               <img
-                src="/images/turma-5.jpg"
-                alt="Treinamento na Equipe Diego Nogueira"
+                src="/images/turma-6.jpg"
+                alt="Treino local no Studio Diego Nogueira"
                 className="h-full w-full object-cover"
               />
             </div>
@@ -499,6 +453,58 @@ export function App() {
                   <p className="text-sm text-[#A1A1AA]">{item.description}</p>
                 </div>
               ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Professor Diego Nogueira Section (por último antes do agendamento) */}
+        <section id="professor" className="border-t border-[#242920] bg-[#121411]/40">
+          <div className="mx-auto grid max-w-6xl grid-cols-1 gap-10 px-5 py-20 lg:grid-cols-12 lg:items-center">
+            <div className="lg:col-span-5">
+              <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-[#242920] bg-[#121411]">
+                <img
+                  src="/images/diego-nogueira.jpg"
+                  alt="Professor Diego Nogueira - Faixa Preta 4º Dan"
+                  className="h-full w-full object-cover object-center"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#090A09] via-transparent to-transparent" />
+                <div className="absolute bottom-5 left-5 right-5 rounded-xl border border-[#EAB308]/30 bg-[#090A09]/90 px-4 py-3 backdrop-blur-md">
+                  <p className="text-base font-extrabold text-white">Diego Nogueira</p>
+                  <p className="text-xs font-semibold text-[#EAB308]">
+                    Faixa Preta 4º Dan • Kickboxing
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="lg:col-span-7 space-y-6">
+              <h2 className="text-3xl font-extrabold tracking-[-0.02em] text-white sm:text-4xl">
+                Liderança dentro e fora do tatame
+              </h2>
+              <p className="text-lg text-[#D4D4D8] leading-relaxed">
+                Com <strong className="text-white">10 anos de experiência</strong> formando atletas e praticantes, o Professor <strong className="text-white">Diego Nogueira (Faixa Preta 4º Dan)</strong> conduz uma metodologia que une técnica apurada de <strong className="text-white">Kickboxing</strong> com respeito, disciplina e evolução constante.
+              </p>
+              <p className="text-base text-[#A1A1AA] leading-relaxed">
+                Hoje a equipe conta com <strong className="text-white">mais de 60 alunos</strong> treinando regularmente em turmas divididas por idade e ritmo, garantindo atenção individualizada para crianças, jovens e adultos.
+              </p>
+
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-3 pt-2">
+                <div className="rounded-xl border border-[#242920] bg-[#090A09] p-4">
+                  <Award className="h-5 w-5 text-[#EAB308] mb-2" />
+                  <p className="text-xl font-black text-white">4º Dan</p>
+                  <p className="text-xs text-[#A1A1AA]">Faixa Preta</p>
+                </div>
+                <div className="rounded-xl border border-[#242920] bg-[#090A09] p-4">
+                  <Calendar className="h-5 w-5 text-[#65A30D] mb-2" />
+                  <p className="text-xl font-black text-white">10 anos</p>
+                  <p className="text-xs text-[#A1A1AA]">Dando aula</p>
+                </div>
+                <div className="rounded-xl border border-[#242920] bg-[#090A09] p-4">
+                  <Users className="h-5 w-5 text-[#EAB308] mb-2" />
+                  <p className="text-xl font-black text-white">+60 alunos</p>
+                  <p className="text-xs text-[#A1A1AA]">Em atividade</p>
+                </div>
+              </div>
             </div>
           </div>
         </section>
